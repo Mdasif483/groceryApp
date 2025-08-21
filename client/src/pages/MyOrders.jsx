@@ -17,6 +17,7 @@ const MyOrders = () => {
     } catch (error) {
       toast.error(error.message);
     }
+    // dummyOrders()    // after check please delete the dummyOrders()
   };
 
   useEffect(() => {
